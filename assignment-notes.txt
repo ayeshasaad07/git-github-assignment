@@ -1,0 +1,6 @@
+Git and GitHub Practical
+
+Repository: git-github-assignment
+Branch: feature-assignment-demo
+
+This file demonstrates how to create and manage files in GitHub.
